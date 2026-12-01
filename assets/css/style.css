@@ -2169,6 +2169,11 @@ section.team {
   margin: 1.25em 0 2.5em 0;
 }
 
+/* Two columns (e.g. a 2x2 grid) */
+.photo-grid.cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .photo-grid figure,
 .photo-figure {
   margin: 0;
